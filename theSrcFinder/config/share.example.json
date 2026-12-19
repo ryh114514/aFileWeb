@@ -1,0 +1,9 @@
+{
+  "roots": [
+    { "name": "共享文件", "path": "D:/Shared" }
+  ],
+  "downloadPrefix": "",
+  "discovery": true,
+  "publicPort": 11451,
+  "serverId": "replace-with-your-uuid"
+}

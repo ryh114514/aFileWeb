@@ -1,0 +1,16 @@
+/.idea/
+/.vscode/
+/mobile/.cache/
+/mobile/.vscode/
+/mobile/android/.kotlin/
+/mobile/android/build/
+/theSrcFinder/config/share.json
+/theSrcFinder/config/application.properties
+/theSrcFinder/config/path.json
+/theSrcFinder/config/pre.json
+/theSrcFinder/config/type.json
+/theSrcFinder/testSql.txt
+**/video-cache/
+*.apk
+*.aab
+/app.jar
